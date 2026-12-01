@@ -4,6 +4,8 @@ packages:
 
 # Moved from package.json (pnpm 11 ignores it there).
 overrides:
+  # Published advisories (2026-12-01): hold these at fixed releases, each within its own major.
+  'proxy-addr@2': '^2.0.8'
   # SECURITY FLOOR for Next.js.
   #
   # The previous floor (>=16.3.5) is no longer a safe one: 16.3.3, 16.3.4
